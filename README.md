@@ -62,7 +62,7 @@ Return Rate: 4.85%
 
 5. Dashboard preview
 
-dashboard.png
+![Dashboard](screenshots/dashboard.png)
 
 6. Key findings
 
