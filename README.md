@@ -62,7 +62,7 @@ Return Rate: 4.85%
 
 5. Dashboard preview
 
-![Dashboard]([dashboard.png](https://github.com/shreyapaikrao242/amazon-india-sales-dashboard/blob/main/dashboard.png))
+![Dashboard]([dashboard.png](https://github.com/shreyapaikrao242/amazon-india-sales-dashboard/dashboard.png))
 
 6. Key findings
 
